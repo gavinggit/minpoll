@@ -117,3 +117,6 @@ dependencies {
         implementation jscFlavor
     }
 }
+
+// Added for 1minpoll Firebase integration
+apply plugin: "com.google.gms.google-services"
